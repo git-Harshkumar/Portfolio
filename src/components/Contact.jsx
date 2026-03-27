@@ -20,8 +20,8 @@ const socials = [
   {
     icon: <FiLinkedin />,
     label: 'LinkedIn',
-    value: 'Coming soon',
-    href: '#',
+    value: 'harsh-kumar',
+    href: 'https://www.linkedin.com/in/harsh-kumar-9b0896325',
     color: '#0a66c2',
   },
 ]
